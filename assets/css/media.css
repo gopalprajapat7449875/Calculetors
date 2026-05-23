@@ -1,0 +1,51 @@
+@media (max-width: 480px) {
+
+    .intrestcal,.bmical,.caloriecal {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .calculator {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .calculator h2 {
+        font-size: 20px;
+    }
+
+    button {
+        font-size: 15px;
+    }
+
+      .bmi-card {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .bmi-card h2 {
+    font-size: 20px;
+  }
+
+  button {
+    font-size: 15px;
+  }
+
+  .calorie-card {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .calorie-card h2 {
+    font-size: 20px;
+  }
+
+  button {
+    font-size: 15px;
+  }
+
+  .result h3 {
+    font-size: 20px;
+  }
+
+}

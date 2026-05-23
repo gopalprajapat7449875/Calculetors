@@ -1,0 +1,292 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+    text-decoration: none;
+}
+
+/* -------------------------------------------------intresetcal----------------------------------------- */
+
+.intrestcal {
+    min-height: 100vh;
+    background: linear-gradient(120deg, #4facfe, #00f800fe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+}
+
+.main ul li {
+
+    padding: 10px 16px;
+    color: green;
+    background-color: #00f2fe;
+    border: 1px solid greenyellow;
+    border-radius: 10px;
+    list-style: none;
+    margin-top: 50px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 22px;
+
+}
+
+.main ul li:hover{
+    color: #00f2fe;
+    background-color: green;
+}
+
+.calculator {
+    width: 360px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.calculator h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    margin-bottom: 20px;
+}
+
+.input-group input:focus {
+    border-color: #4facfe;
+}
+
+.input-group span {
+    color: red;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #4facfe;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00c6ff;
+}
+
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f5f7fa;
+    border-radius: 10px;
+}
+
+.result p {
+    font-size: 15px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.result span {
+    font-weight: 600;
+}
+
+/* -------------------------------------------------------BMIcal----------------------------------------- */
+
+.bmical {
+  min-height: 100vh;
+  background: linear-gradient(150deg, #fff, #764ba2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 300px;
+}
+
+.bmi-card {
+  width: 360px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+.bmi-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #667eea;
+}
+
+.input-group small {
+  color: red;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #667eea;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5a67d8;
+}
+
+.result {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f4f6fb;
+  border-radius: 10px;
+}
+
+.result p {
+  font-size: 15px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.result span {
+  font-weight: 600;
+}
+
+
+/* ----------------------------------------------Caloriecal--------------------------------------------- */
+
+.caloriecal {
+  min-height: 100vh;
+  background: linear-gradient(240deg, #43cea9, #000);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 300px;
+}
+
+.calorie-card {
+  width: 380px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 18px;
+ 
+  box-shadow: 0 25px 45px rgba(0,0,0,0.25);
+}
+
+.calorie-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.input-group {
+  margin-bottom: 14px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #43cea2;
+}
+
+.input-group small {
+  font-size: 12px;
+  color: red;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 12px;
+  background: #43cea2;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #36b38a;
+}
+
+.result {
+  margin-top: 20px;
+  padding: 18px;
+  background: #f3f7fa;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.result p {
+  font-size: 14px;
+  color: #555;
+}
+
+.result h3 {
+  margin-top: 8px;
+  font-size: 22px;
+  color: #185a9d;
+}

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/media.css" />
+</head>
+
+<body>
+    <!-- ------------------------------------------------Simple Interest Calculator------------------------------->
+
+    <div id="simplecal" class="intrestcal">
+        <div class="main">
+            <ul>
+                <a href="#simplecal">
+                    <li>Simple Interest Calculator</li>
+                </a>
+                <a href="#bmicalc">
+                    <li>BMI(Boday Mass Index) Calculator</li>
+                </a>
+                <a href="#calorie">
+                    <li>Calorie Calculator</li>
+                </a>
+            </ul>
+        </div>
+
+
+        <div class="calculator">
+            <h2>Simple Interest Calculator</h2>
+
+            <div class="input-group">
+                <label>Principal Amount</label>
+                <input id="amount" name="Amount" type="number" placeholder="Enter principal">
+                <span></span>
+            </div>
+
+            <div class="input-group">
+                <label>Rate of Interest (%)</label>
+                <input id="intrestrate" name="Interest-Rate" type="number" placeholder="Enter rate">
+                <span></span>
+            </div>
+
+            <div class="input-group">
+                <label>Time (Years)</label>
+                <input id="time" name="Time" type="number" placeholder="Enter time">
+                <span></span>
+            </div>
+
+            <button type="button" id="result">Calculate</button>
+
+            <div class="result">
+                <p>Interest Amount: <span id="Interest">₹ 0</span></p>
+                <p>Total Amount: <span id="total">₹ 0</span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ------------------------------------------------------------BMIcal---------------------------------     -->
+
+    <div id="bmicalc" class="bmical">
+
+        <div class="main">
+            <ul>
+                <a href="#simplecal">
+                    <li>Simple Interest Calculator</li>
+                </a>
+                <a href="#bmicalc">
+                    <li>BMI(Boday Mass Index) Calculator</li>
+                </a>
+                <a href="#calorie">
+                    <li>Calorie Calculator</li>
+                </a>
+            </ul>
+        </div>
+
+        <div class="bmi-card">
+            <h2>BMI Calculator</h2>
+
+            <div class="input-group">
+                <label>Height (cm)</label>
+                <input id="height" name="Height" type="number" placeholder="Enter height">
+                <small></small>
+            </div>
+
+            <div class="input-group">
+                <label>Weight (kg)</label>
+                <input id="weight" name="Weight" type="number" placeholder="Enter weight">
+                <small></small>
+            </div>
+
+            <button type="button" id="calcBtn">Calculate</button>
+
+            <div class="result">
+                <p>BMI Value: <span id="bmi">0</span></p>
+                <p>Category: <span id="category">—</span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ---------------------------------------------------------CalorieCal--------------------------------------- -->
+
+    <div id="calorie" class="caloriecal">
+
+        <div class="main">
+            <ul>
+                <a href="#simplecal">
+                    <li>Simple Interest Calculator</li>
+                </a>
+                <a href="#bmicalc">
+                    <li>BMI(Boday Mass Index) Calculator</li>
+                </a>
+                <a href="#calorie">
+                    <li>Calorie Calculator</li>
+                </a>
+            </ul>
+        </div>
+
+        <div class="calorie-card">
+            <h2>Daily Calorie Calculator</h2>
+
+            <div class="input-group">
+                <label>Age (years)</label>
+                <input name="Age" type="number" id="age" placeholder="Enter age">
+                <small></small>
+            </div>
+
+            <div class="input-group">
+                <label>Gender</label>
+                <select name="Gender" id="gender">
+                    <option value="">Select gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                </select>
+                <small></small>
+            </div>
+
+            <div class="input-group">
+                <label>Weight (kg)</label>
+                <input name="Weight" type="number" id="weightcal" placeholder="Enter weight">
+                <small></small>
+            </div>
+
+            <div class="input-group">
+                <label>Height (cm)</label>
+                <input name="Height" type="number" id="heightcal" placeholder="Enter height">
+                <small></small>
+            </div>
+
+            <div class="input-group">
+                <label>Activity Level</label>
+                <select name="Activity" id="activity">
+                    <option value="">Select activity</option>
+                    <option value="1.2">Sedentary (little exercise)</option>
+                    <option value="1.375">Lightly active</option>
+                    <option value="1.55">Moderately active</option>
+                    <option value="1.725">Very active</option>
+                    <option value="1.9">Extra active</option>
+                </select>
+                <small></small>
+            </div>
+
+            <button type="button" id="calculate">Calculate</button>
+
+            <div class="result">
+                <p>Daily Calories Required:</p>
+                <h3><span id="calories">0</span> kcal</h3>
+            </div>
+        </div>
+
+
+    </div>
+
+</body>
+<script src="assets/js/main.js"></script>
+
+</html>
